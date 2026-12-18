@@ -23,10 +23,12 @@ Also: [AI Text Cleaner](https://cleaner.gamelogic.dev/), a small web tool, and m
 - **Immich**: [PR #32611](https://github.com/immich-app/immich/pull/32611) (merged) fixes stale OCR text sticking around on mobile after a sync ([#32337](https://github.com/immich-app/immich/issues/32337)).
 - **Immich**: [PR #32812](https://github.com/immich-app/immich/pull/32812) (merged) adds a reset sync for the mobile OCR reset.
 - **Immich**: [PR #33826](https://github.com/immich-app/immich/pull/33826) (open) permanently deletes locked assets in deleteAll.
+- **Polars**: [PR #31033](https://github.com/pola-rs/polars/pull/31033) (open) adds the var_horizontal expression, my first Rust contribution.
 
 ## Experience
 
 **Independent Software Engineer, Game Logic and Freelance Clients** · May 2026 to Present
+- **Multi-agent dev setup:** Run specialized AI agents for code, design, writing, GitHub, and research, with feature branches, PR review, and progress files in each repo, so I check the work instead of trusting it blindly.
 
 **Data Engineer (full-stack), Civera** · May 2025 to Oct 2026
 - Wrote Claude skills to set up and run Dagster on multi-million-record pipelines, cutting the setup and formatting work from about 3 days to 3 to 6 hours.
